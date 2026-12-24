@@ -122,7 +122,7 @@ Course_enrolement-fronted/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_FRONTEND_REPOSITORY_URL
+git clone https://github.com/polokrf/Course_enrolement-fronted.git
 ```
 
 ### 2. Navigate to the Project
@@ -142,7 +142,7 @@ npm install
 Create a `.env.local` file in the project root.
 
 ```env
-NEXT_PUBLIC_API_URL=http://localhost:5000/api
+NEXT_PUBLIC_API_URL=http://localhost:5000/api  // https://course-enrolement-backend.vercel.app/
 ```
 
 Replace the API URL with your deployed backend URL when deploying to production.
